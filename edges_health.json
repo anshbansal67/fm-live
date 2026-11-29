@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-29T00:13:28Z",
+ "ts": "2026-11-29T01:17:24Z",
  "source": "mac",
  "overall": "FAIL",
  "checks": {
@@ -13,7 +13,7 @@
   },
   "picks feed push": {
    "state": "OK",
-   "why": "last push to fm-live 62 min ago"
+   "why": "last push to fm-live 63 min ago"
   },
   "record push": {
    "state": "OK",
@@ -29,7 +29,7 @@
   },
   "cloud run": {
    "state": "OK",
-   "why": "last cloud run 6 min ago (shadow, FAIL)"
+   "why": "last cloud run 10 min ago (shadow, FAIL)"
   },
   "TheRundown": {
    "state": "OK",
