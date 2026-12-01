@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-01T00:56:23Z",
+ "ts": "2026-12-01T02:00:20Z",
  "source": "mac",
- "overall": "FAIL",
+ "overall": "WARN",
  "checks": {
   "recorder loop": {
    "state": "OK",
@@ -17,19 +17,19 @@
   },
   "record push": {
    "state": "OK",
-   "why": "last push to fm-live 15 min ago"
+   "why": "last push to fm-live 10 min ago"
   },
   "OddsPapi": {
-   "state": "FAIL",
-   "why": "blocked: quota 251/250 (resets monthly)"
+   "state": "OK",
+   "why": "quota 9/250"
   },
   "the-odds-api": {
    "state": "OK",
-   "why": "419 credits left"
+   "why": "498 credits left"
   },
   "cloud run": {
    "state": "OK",
-   "why": "last cloud run 19 min ago (shadow, WARN)"
+   "why": "last cloud run 23 min ago (shadow, WARN)"
   },
   "TheRundown": {
    "state": "OK",
@@ -47,7 +47,7 @@
    "minutes": 93
   }
  ],
- "status": "FAIL",
- "since": "2026-11-20T21:03:11Z",
- "reason": "OddsPapi: blocked: quota 251/250 (resets monthly)"
+ "status": "WARN",
+ "since": "2026-12-01T01:01:18Z",
+ "reason": "gaps over 30 min (24 h): 1 gap(s): 30 Nov 10:37-12:09 UTC (93 min)"
 }
