@@ -1,0 +1,15 @@
+The T20 batter who plays most like Rajat Patidar is Tim David, and the one who plays most like David is Patidar. They are first on each other's list out of the 1,088 batters Fine Margins rates, and Royal Challengers Bengaluru retained both of them for 2027.
+
+In IPL numbers (the same player run through today's IPL against average opposition) both strike at 172, where the IPL average is 150, and both are out once every 20 balls. Patidar hits a boundary off 25% of his balls and David off 26%.
+
+The ratings put Patidar 3rd and David 14th. Ball for ball they are close: +5.32 points of win chance per 24 balls for Patidar, +4.91 for David. The ranking counts the balls each one actually gets, about 19 an innings for Patidar and 13 for David, which makes it +4.29 per innings for Patidar and +2.72 for David, against an average IPL batter.
+
+By phase, David adds more in the powerplay (+5.7 per 24 balls to Patidar's +3.0). Patidar adds more in the middle overs (+6.1 to +4.9) and at the death (+7.7 to +6.4).
+
+Both ranks have a range: Patidar is likely 2nd to 31st, David 8th to 55th.
+
+fine-margins.com/t20/compare?a=rajat-patidar&b=tim-david
+
+Data: Fine Margins T20 ratings, Cricsheet ball-by-ball. IPL retentions as reported, as of 30 November.
+
+#RCB #RajatPatidar #TimDavid #IPL #CricketStats #FineMargins
