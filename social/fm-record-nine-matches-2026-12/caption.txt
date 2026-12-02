@@ -1,0 +1,17 @@
+Every Fine Margins forecast goes up before the first ball and gets scored after the last. Nine matches are on the record so far, from the ILT20 and the Syed Mushtaq Ali Trophy between 22 November and 1 December, with 185 batter forecasts.
+
+Each batter gets a chance of making 30 or more. Across the 185, those chances add up to 31, and 31 of them made 30 or more.
+
+We have been too high on runs, though. The forecasts came to 13.82 a batter and they scored 12.29.
+
+For the first-innings total we give a middle 50%, which should miss half the time. Five of the eight totals landed inside it. The worst miss was Gulf Giants v MI Emirates on 24 November: we said 150 to 193, with 173 in the middle, and MI Emirates made 91. Twice we were too low. MI Emirates made 207 against Abu Dhabi Knight Riders on 26 November (we said 136 to 177), and Gulf Giants made 203 against Sharjah Warriorz on 1 December (145 to 187).
+
+The batter we expected to score most in each match reached his number five times in nine. Babar Azam made 86 on 23 November when we had him at 28.4, then 11 on 28 November when we had him at 30.0.
+
+Nine matches is a small sample. Before the live record, the same page has the blind test: frozen before each season from 2022 to 2026, the model projected 27,584 player-innings in 1,228 matches it had never seen, and beat each player's recent form in every season.
+
+The Big Bash joins the record from 12 December. Every forecast, hits and misses: fine-margins.com/t20/record
+
+Forecasts: Fine Margins player projections, frozen before the start. Record as of 2 December.
+
+#ILT20 #SMAT #CricketStats #FineMargins
