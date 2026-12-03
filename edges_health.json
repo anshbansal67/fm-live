@@ -1,11 +1,11 @@
 {
- "ts": "2026-12-03T08:58:30Z",
+ "ts": "2026-12-03T10:02:37Z",
  "source": "mac",
  "overall": "OK",
  "checks": {
   "recorder loop": {
    "state": "OK",
-   "why": "last loop 1 min ago"
+   "why": "last loop 0 min ago"
   },
   "gaps over 30 min (24 h)": {
    "state": "OK",
@@ -25,11 +25,11 @@
   },
   "the-odds-api": {
    "state": "OK",
-   "why": "482 credits left"
+   "why": "480 credits left"
   },
   "cloud run": {
    "state": "OK",
-   "why": "last cloud run 21 min ago (shadow, WARN)"
+   "why": "last cloud run 25 min ago (shadow, WARN)"
   },
   "TheRundown": {
    "state": "OK",
