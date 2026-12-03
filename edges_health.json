@@ -1,11 +1,11 @@
 {
- "ts": "2026-12-03T10:02:37Z",
+ "ts": "2026-12-03T11:02:20Z",
  "source": "mac",
- "overall": "OK",
+ "overall": "WARN",
  "checks": {
   "recorder loop": {
    "state": "OK",
-   "why": "last loop 0 min ago"
+   "why": "last loop 1 min ago"
   },
   "gaps over 30 min (24 h)": {
    "state": "OK",
@@ -13,11 +13,11 @@
   },
   "picks feed push": {
    "state": "OK",
-   "why": "last push to fm-live 63 min ago"
+   "why": "last push to fm-live 59 min ago"
   },
   "record push": {
    "state": "OK",
-   "why": "last push to fm-live 0 min ago"
+   "why": "last push to fm-live 24 min ago"
   },
   "OddsPapi": {
    "state": "OK",
@@ -36,12 +36,12 @@
    "why": "key present"
   },
   "lane hooks": {
-   "state": "OK",
-   "why": "no failures in the last hour"
+   "state": "WARN",
+   "why": "1 failures in the last hour:  edges_teams.py failed: w') as fh:"
   }
  },
  "gaps_24h": [],
- "status": "OK",
- "since": "2026-12-03T08:28:43Z",
- "reason": "all checks OK"
+ "status": "WARN",
+ "since": "2026-12-03T10:40:03Z",
+ "reason": "lane hooks: 1 failures in the last hour:  edges_teams.py failed: w') as fh:"
 }
