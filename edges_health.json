@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-04T04:01:21Z",
+ "ts": "2026-12-04T05:05:18Z",
  "source": "mac",
  "overall": "OK",
  "checks": {
@@ -25,11 +25,11 @@
   },
   "the-odds-api": {
    "state": "OK",
-   "why": "480 credits left"
+   "why": "478 credits left"
   },
   "cloud run": {
    "state": "OK",
-   "why": "last cloud run 24 min ago (shadow, WARN)"
+   "why": "last cloud run 28 min ago (shadow, WARN)"
   },
   "TheRundown": {
    "state": "OK",
