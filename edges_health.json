@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-04T22:08:40Z",
+ "ts": "2026-12-04T23:12:36Z",
  "source": "mac",
  "overall": "OK",
  "checks": {
@@ -29,7 +29,7 @@
   },
   "cloud run": {
    "state": "OK",
-   "why": "last cloud run 31 min ago (shadow, WARN)"
+   "why": "last cloud run 35 min ago (shadow, WARN)"
   },
   "TheRundown": {
    "state": "OK",
