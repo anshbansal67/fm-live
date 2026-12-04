@@ -1,11 +1,11 @@
 {
- "ts": "2026-12-04T13:36:51Z",
+ "ts": "2026-12-04T14:41:07Z",
  "source": "mac",
  "overall": "OK",
  "checks": {
   "recorder loop": {
    "state": "OK",
-   "why": "last loop 0 min ago"
+   "why": "last loop 1 min ago"
   },
   "gaps over 30 min (24 h)": {
    "state": "OK",
@@ -17,7 +17,7 @@
   },
   "record push": {
    "state": "OK",
-   "why": "last push to fm-live 14 min ago"
+   "why": "last push to fm-live 10 min ago"
   },
   "OddsPapi": {
    "state": "OK",
@@ -29,7 +29,7 @@
   },
   "cloud run": {
    "state": "OK",
-   "why": "last cloud run 30 min ago (shadow, WARN)"
+   "why": "last cloud run 34 min ago (shadow, WARN)"
   },
   "TheRundown": {
    "state": "OK",
