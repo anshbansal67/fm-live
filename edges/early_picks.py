@@ -36,7 +36,11 @@ def get(path, p, cool):
             try:
                 r = urllib.request.urlopen(urllib.request.Request('https://api.oddspapi.io/v4/' + path + '?' + urllib.parse.urlencode(q), headers={'User-Agent': 'fm/1'}), timeout=40)
                 out = json.loads(r.read())
-            except urllib.error.HTTPError as e: out = {'_err': e.code}
+            except urllib.error.HTTPError as e:
+                out = {'_err': e.code}
+                try:   # 5 Dec (Claude, with Ansh): keep the refusal text so a 403/429 says why (key not in it)
+                    open(OD + '.oddspapi_last_error.json', 'w').write(json.dumps(dict(ts=pd.Timestamp.now(tz='UTC').isoformat(), path=path, code=e.code, body=e.read()[:1500].decode(errors='replace'))))
+                except Exception: pass
             except Exception: out = None
             _last[path] = L[path] = time.time()
             try: json.dump(L, open(lf, 'w'))
@@ -65,7 +69,7 @@ def t20i_tourns(ok):
     return {t['tournamentId']: 'T20 internationals' for t in cat if t.get('categoryName') == 'International' and re.search(r'T20|Twenty20', t.get('tournamentName', ''))
             and not re.search(r'wom|\bA\b|\bU19\b', t.get('tournamentName', ''), re.I) and (t.get('futureFixtures') or t.get('upcomingFixtures'))}
 def fixtures(now):
-    ok, used, lim = quota_ok(); out = []
+    ok, used, lim = quota_ok(); out = []; LIVE_OK[0] = ok
     TT = {**TOURN, **t20i_tourns(ok)}   # 20 Nov: dict(..., **x) failed on integer tournament ids (TypeError since 15 Nov)
     spent = 0; cap = int(os.environ.get('EP_MAX_METERED_RUN', '2'))
     for tid in TT:   # the leagues come first in TT, then the T20I series
@@ -83,10 +87,42 @@ def fixtures(now):
         if not os.path.exists(f) and os.path.exists(OD + f'fix_{tid}.json'): f = OD + f'fix_{tid}.json'   # 15 Nov: quota spent -> the 14 Nov full lists (no metered call)
         if os.path.exists(f): out += [dict(x, _t=TT[tid]) for x in json.load(open(f)) if x.get('statusId') == 0 and pd.Timestamp(x['startTime']) > now]
     return out, used, lim
-def prices(fid):
+LIVE_OK = [False]
+def live_odds_fallback(fid, hrs):
+    """5 Dec (Claude, with Ansh): since 1 Dec OddsPapi's free plan answers historical-odds for upcoming fixtures with 403 RESTRICTED_ACCESS
+    ("only available for finished fixtures"), so every snapshot came back empty. Fallback: /v4/odds, one metered request returning every
+    bookmaker for the fixture. Rationed so the month's quota holds: only inside the arm windows (12-30 h out for B, the last 35 min for BT),
+    at most one call per fixture per window, a second only if the first had no Pinnacle or no UK price and 6 h have passed (B), never when
+    the quota check is short. Closing prices still come free from historical-odds once a match has finished. The pick rule is unchanged."""
+    if hrs is None or not LIVE_OK[0]: return {}
+    win = 'BT' if hrs <= 0.6 else 'B' if 12 <= hrs <= 30 else None
+    if not win: return {}
+    sf = OD + '.op_live_taken.json'
+    try: S = json.load(open(sf))
+    except Exception: S = {}
+    k = f'{fid}|{win}'; prev = S.get(k, [])
+    if prev and (win == 'BT' or len(prev) >= 2 or prev[-1].get('priced') or time.time() - prev[-1]['t'] < 6 * 3600): return {}
+    d = get('odds', {'fixtureId': fid}, 0.6); books = {}
+    if isinstance(d, dict) and '_err' not in d:
+        for bk, bv in (d.get('bookmakerOdds') or {}).items():
+            if bv.get('suspended') or bv.get('bookmakerIsActive') is False: continue
+            m = (bv.get('markets') or {}).get('271')
+            if not m: continue
+            pr = []
+            for oid in ('271', '272'):
+                z = (((m.get('outcomes') or {}).get(oid) or {}).get('players') or {}).get('0') or {}
+                pr.append(z.get('price') if z.get('active', True) else None)
+            if all(pr): books[bk] = pr
+    prev.append(dict(t=time.time(), priced=bool(books.get(SHARP)) and any(b in UK for b in books), err=(d or {}).get('_err') if isinstance(d, dict) else 'net'))
+    S[k] = prev
+    try: json.dump(S, open(sf, 'w'))
+    except Exception: pass
+    return books
+def prices(fid, hrs_=None):
     books = {}
     for i, g in enumerate(GROUPS):
         d = get('historical-odds', {'fixtureId': fid, 'bookmakers': g}, 5.3)
+        if i == 0 and isinstance(d, dict) and d.get('_err') == 403: return live_odds_fallback(fid, hrs_)   # 5 Dec: free plan refuses historical-odds before the start
         if i == 0 and (not isinstance(d, dict) or '_err' in d or not d.get('bookmakers')): break   # 15 Nov (lane 2): nothing priced yet (Pinnacle's group empty) -> skip the other 3 calls
         if not isinstance(d, dict) or '_err' in d: continue
         for bk, bv in (d.get('bookmakers') or {}).items():
@@ -110,7 +146,7 @@ def sweep(fx, now, lo, hi, arm, dry, seen):
     for x in fx:
         st = pd.Timestamp(x['startTime']); hrs = (st - now).total_seconds() / 3600
         if not (lo <= hrs <= hi): continue
-        PROPS.clear(); books = prices(x['fixtureId']); n += 1
+        PROPS.clear(); books = prices(x['fixtureId'], hrs); n += 1
         if PROPS and not dry:
             tsn = pd.Timestamp.now(tz='UTC').isoformat()
             with open(LV + 'player_props.jsonl', 'a') as fp_:

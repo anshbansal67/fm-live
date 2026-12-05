@@ -29,6 +29,18 @@ pm = mins(pk_t); C['picks feed push'] = ('WARN' if pm is None or pm > 150 else '
 rm = mins(rec_t)
 if not ACTIONS: C['record push'] = ('WARN' if rm is None or rm > 90 else 'OK', f'last push to fm-live {rm} min ago' if rm is not None else 'no push found')
 C['OddsPapi'] = ('FAIL', f"blocked: quota {m.group(1)}/{m.group(2)} (resets monthly)") if 'blocked' in ep else (('OK', f'quota {m.group(1)}/{m.group(2)}') if m else ('WARN', 'no early-picks run found'))
+# 5 Dec (Claude, with Ansh): the OddsPapi check above only read the quota, so 403s on every price call since 1 Dec showed as OK.
+# Now: of the price snapshots in the last 24 h, how many actually came back with a price. Snapshots taken but none priced -> red.
+_ef = LV + 'early_odds.jsonl'; _n = _p = 0
+if os.path.exists(_ef):
+    with open(_ef, 'rb') as _f:
+        _f.seek(max(0, os.path.getsize(_ef) - 400000)); _tail = _f.read().decode(errors='replace').splitlines()[1:]
+    for _l in _tail:
+        try: _d = json.loads(_l); _t = dt.datetime.fromisoformat(str(_d['ts']).replace('Z', '+00:00'))
+        except Exception: continue
+        if now - _t < dt.timedelta(hours=24): _n += 1; _p += bool(_d.get('books'))
+_em = re.search(r'errors (\{[^}]*\})', ep); _err = _em.group(1) if _em else 'none'
+C['price feed'] = (('FAIL' if _p == 0 else 'OK'), f'{_p} of {_n} price snapshots in 24 h had prices (last run errors {_err})') if _n else ('OK', 'no fixtures in the window in 24 h')
 rem = oa.get('remaining'); C['the-odds-api'] = ('FAIL' if rem is not None and rem < 50 else 'WARN' if rem is not None and rem < 100 else 'OK', f'{rem} credits left' if rem is not None else 'no state')   # 15:00 item 7: under 50 -> red
 # 15 Nov (coordinator 15:00 item 7; 22:00: two missed slots): the cloud run missing for 65 min -> red. Read from the public heartbeat in the fm-live checkout (Mac side);
 # only once a heartbeat has ever been published, so a cloud that hasn't started yet doesn't show red.
