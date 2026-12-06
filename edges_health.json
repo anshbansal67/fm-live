@@ -1,11 +1,11 @@
 {
- "ts": "2026-12-06T15:37:50Z",
+ "ts": "2026-12-06T16:42:01Z",
  "source": "mac",
  "overall": "OK",
  "checks": {
   "recorder loop": {
    "state": "OK",
-   "why": "last loop 0 min ago"
+   "why": "last loop 1 min ago"
   },
   "gaps over 30 min (24 h)": {
    "state": "OK",
@@ -17,15 +17,15 @@
   },
   "record push": {
    "state": "OK",
-   "why": "last push to fm-live 0 min ago"
+   "why": "last push to fm-live 30 min ago"
   },
   "OddsPapi": {
    "state": "OK",
-   "why": "quota 39/250"
+   "why": "quota 40/250"
   },
   "price feed": {
    "state": "OK",
-   "why": "1 of 60 price snapshots in 24 h had prices (last run errors {403: 2})"
+   "why": "2 of 59 price snapshots in 24 h had prices (last run errors {403: 2})"
   },
   "the-odds-api": {
    "state": "OK",
@@ -33,7 +33,7 @@
   },
   "cloud run": {
    "state": "OK",
-   "why": "last cloud run 0 min ago (shadow, WARN)"
+   "why": "last cloud run 35 min ago (shadow, WARN)"
   },
   "TheRundown": {
    "state": "OK",
