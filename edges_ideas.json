@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-07T10:49Z",
+ "asof": "2026-12-07T11:53Z",
  "stages": {
   "1": "Idea",
   "2": "Registered test on past prices",
@@ -62,9 +62,9 @@
    "stage": 3,
    "what": "the same rule on one-day internationals",
    "n": 3,
-   "scored": 2,
-   "clv": 0.052432323232323164,
-   "se": 0.038476767676767665,
+   "scored": 3,
+   "clv": 0.10152219462383398,
+   "se": 0.053882304054167204,
    "verdict_at": 100,
    "status": "live paper, its own count"
   },
