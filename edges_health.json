@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-08T09:05:05Z",
+ "ts": "2026-12-08T10:09:02Z",
  "source": "mac",
- "overall": "FAIL",
+ "overall": "WARN",
  "checks": {
   "recorder loop": {
    "state": "OK",
@@ -13,19 +13,19 @@
   },
   "picks feed push": {
    "state": "OK",
-   "why": "last push to fm-live 62 min ago"
+   "why": "last push to fm-live 63 min ago"
   },
   "record push": {
    "state": "OK",
-   "why": "last push to fm-live 29 min ago"
+   "why": "last push to fm-live 25 min ago"
   },
   "OddsPapi": {
    "state": "OK",
    "why": "quota 52/250"
   },
   "price feed": {
-   "state": "FAIL",
-   "why": "0 of 46 price snapshots in 24 h had prices (last run errors {403: 3})"
+   "state": "OK",
+   "why": "1 of 47 price snapshots in 24 h had prices (last run errors {403: 3})"
   },
   "the-odds-api": {
    "state": "OK",
@@ -33,7 +33,7 @@
   },
   "cloud run": {
    "state": "OK",
-   "why": "last cloud run 28 min ago (shadow, WARN)"
+   "why": "last cloud run 32 min ago (shadow, WARN)"
   },
   "TheRundown": {
    "state": "OK",
@@ -51,7 +51,7 @@
    "minutes": 103
   }
  ],
- "status": "FAIL",
- "since": "2026-12-08T08:45:41Z",
- "reason": "price feed: 0 of 46 price snapshots in 24 h had prices (last run errors {403: 3})"
+ "status": "WARN",
+ "since": "2026-12-08T09:10:18Z",
+ "reason": "gaps over 30 min (24 h): 1 gap(s): 07 Dec 15:22-17:05 UTC (103 min)"
 }
