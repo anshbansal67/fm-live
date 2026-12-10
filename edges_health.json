@@ -1,31 +1,31 @@
 {
- "ts": "2026-12-10T02:33:34Z",
+ "ts": "2026-12-10T18:39:07Z",
  "source": "mac",
  "overall": "WARN",
  "checks": {
   "recorder loop": {
    "state": "OK",
-   "why": "last loop 1 min ago"
+   "why": "last loop 0 min ago"
   },
   "gaps over 30 min (24 h)": {
    "state": "WARN",
-   "why": "4 gap(s): 09 Dec 22:18-00:05 UTC (107 min); 10 Dec 00:59-01:30 UTC (31 min); 10 Dec 01:30-02:28 UTC (58 min)"
+   "why": "7 gap(s): 10 Dec 02:37-10:18 UTC (462 min); 10 Dec 10:18-17:09 UTC (411 min); 10 Dec 17:25-18:34 UTC (70 min)"
   },
   "picks feed push": {
-   "state": "OK",
-   "why": "last push to fm-live 142 min ago"
+   "state": "WARN",
+   "why": "last push to fm-live 964 min ago"
   },
   "record push": {
    "state": "OK",
-   "why": "last push to fm-live 0 min ago"
+   "why": "last push to fm-live 87 min ago"
   },
   "OddsPapi": {
    "state": "OK",
-   "why": "quota 66/250"
+   "why": "quota 71/250"
   },
   "price feed": {
    "state": "OK",
-   "why": "2 of 82 price snapshots in 24 h had prices (last run errors {403: 5})"
+   "why": "1 of 51 price snapshots in 24 h had prices (last run errors {403: 5})"
   },
   "the-odds-api": {
    "state": "OK",
@@ -33,7 +33,7 @@
   },
   "cloud run": {
    "state": "OK",
-   "why": "last cloud run 26 min ago (shadow, WARN)"
+   "why": "last cloud run 32 min ago (shadow, WARN)"
   },
   "TheRundown": {
    "state": "OK",
@@ -64,9 +64,24 @@
    "start": "2026-12-10T01:30Z",
    "end": "2026-12-10T02:28Z",
    "minutes": 58
+  },
+  {
+   "start": "2026-12-10T02:37Z",
+   "end": "2026-12-10T10:18Z",
+   "minutes": 462
+  },
+  {
+   "start": "2026-12-10T10:18Z",
+   "end": "2026-12-10T17:09Z",
+   "minutes": 411
+  },
+  {
+   "start": "2026-12-10T17:25Z",
+   "end": "2026-12-10T18:34Z",
+   "minutes": 70
   }
  ],
  "status": "WARN",
- "since": "2026-12-10T00:15:21Z",
- "reason": "gaps over 30 min (24 h): 4 gap(s): 09 Dec 22:18-00:05 UTC (107 min); 10 Dec 00:59-01:30 UTC (31 min); 10 Dec 01:30-02:28 UTC (58 min)"
+ "since": "2026-12-10T18:39:07Z",
+ "reason": "gaps over 30 min (24 h): 7 gap(s): 10 Dec 02:37-10:18 UTC (462 min); 10 Dec 10:18-17:09 UTC (411 min); 10 Dec 17:25-18:34 UTC (70 min); picks feed push: last push to fm-live 964 min ago"
 }

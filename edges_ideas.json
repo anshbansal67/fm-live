@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-10T02:34Z",
+ "asof": "2026-12-10T18:40Z",
  "stages": {
   "1": "Idea",
   "2": "Registered test on past prices",
@@ -14,9 +14,9 @@
    "stage": 3,
    "what": "UK price at least 3% over Pinnacle's fair price, 12-48 h before, or at the toss",
    "n": 2,
-   "scored": 1,
-   "clv": 0.0418,
-   "se": null,
+   "scored": 2,
+   "clv": 0.03825,
+   "se": 0.0035499999999999976,
    "verdict_at": 200,
    "status": "live paper: the record above"
   },
@@ -38,9 +38,9 @@
    "stage": 3,
    "what": "the same rule on three more competitions (added 15 Nov; the backtest covered IPL and PSL); their picks count towards the 200",
    "n": 2,
-   "scored": 1,
-   "clv": 0.0418,
-   "se": null,
+   "scored": 2,
+   "clv": 0.03825,
+   "se": 0.0035499999999999976,
    "verdict_at": 200,
    "status": "live paper, inside the record above"
   },
@@ -50,11 +50,11 @@
    "stage": 3,
    "what": "each arm judged at 50, 100, 150 and 200 scored picks from 1 Dec, against fixed bars; registered 15 Nov 2026, 22:51 UTC (fm-live commit 17bb755, registered/EDGES-VERDICT-SEQ.md)",
    "n": 1,
-   "scored": 0,
+   "scored": 1,
    "clv": null,
    "se": null,
    "verdict_at": 50,
-   "status": "next look at 50 scored picks in an arm (0 scored so far, both arms)"
+   "status": "next look at 50 scored picks in an arm (1 scored so far, both arms)"
   },
   {
    "name": "Arm B on ODIs (the-odds-api)",
