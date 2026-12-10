@@ -1,23 +1,23 @@
 {
- "ts": "2026-12-09T21:34:57Z",
+ "ts": "2026-12-10T00:10:12Z",
  "source": "mac",
- "overall": "WARN",
+ "overall": "FAIL",
  "checks": {
   "recorder loop": {
    "state": "OK",
-   "why": "last loop 1 min ago"
+   "why": "last loop 0 min ago"
   },
   "gaps over 30 min (24 h)": {
    "state": "WARN",
-   "why": "1 gap(s): 09 Dec 20:05-21:34 UTC (89 min)"
+   "why": "2 gap(s): 09 Dec 20:05-21:34 UTC (89 min); 09 Dec 22:18-00:05 UTC (107 min)"
   },
   "picks feed push": {
-   "state": "OK",
-   "why": "last push to fm-live 144 min ago"
+   "state": "WARN",
+   "why": "last push to fm-live 154 min ago"
   },
   "record push": {
-   "state": "OK",
-   "why": "last push to fm-live 0 min ago"
+   "state": "WARN",
+   "why": "last push to fm-live 111 min ago"
   },
   "OddsPapi": {
    "state": "OK",
@@ -25,23 +25,23 @@
   },
   "price feed": {
    "state": "OK",
-   "why": "2 of 83 price snapshots in 24 h had prices (last run errors {403: 4})"
+   "why": "2 of 75 price snapshots in 24 h had prices (last run errors {403: 4})"
   },
   "the-odds-api": {
    "state": "OK",
    "why": "460 credits left"
   },
   "cloud run": {
-   "state": "OK",
-   "why": "last cloud run 28 min ago (shadow, WARN)"
+   "state": "FAIL",
+   "why": "last cloud run 123 min ago (shadow, WARN)"
   },
   "TheRundown": {
    "state": "OK",
    "why": "key present"
   },
   "lane hooks": {
-   "state": "OK",
-   "why": "no failures in the last hour"
+   "state": "WARN",
+   "why": "4 failures in the last hour:  oa_odi_eval.py failed:     ~~~~^^^^^^^^^^^^^^^^^^^^^;  edges_teams.py failed: w') as fh:"
   }
  },
  "gaps_24h": [
@@ -49,9 +49,14 @@
    "start": "2026-12-09T20:05Z",
    "end": "2026-12-09T21:34Z",
    "minutes": 89
+  },
+  {
+   "start": "2026-12-09T22:18Z",
+   "end": "2026-12-10T00:05Z",
+   "minutes": 107
   }
  ],
- "status": "WARN",
- "since": "2026-12-09T19:51:19Z",
- "reason": "gaps over 30 min (24 h): 1 gap(s): 09 Dec 20:05-21:34 UTC (89 min)"
+ "status": "FAIL",
+ "since": "2026-12-10T00:10:12Z",
+ "reason": "cloud run: last cloud run 123 min ago (shadow, WARN)"
 }
