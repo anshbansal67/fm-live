@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-10T18:40Z",
+ "asof": "2026-12-10T23:51Z",
  "stages": {
   "1": "Idea",
   "2": "Registered test on past prices",
@@ -15,8 +15,8 @@
    "what": "UK price at least 3% over Pinnacle's fair price, 12-48 h before, or at the toss",
    "n": 2,
    "scored": 2,
-   "clv": 0.03825,
-   "se": 0.0035499999999999976,
+   "clv": 0.030399999999999996,
+   "se": 0.011399999999999999,
    "verdict_at": 200,
    "status": "live paper: the record above"
   },
@@ -39,8 +39,8 @@
    "what": "the same rule on three more competitions (added 15 Nov; the backtest covered IPL and PSL); their picks count towards the 200",
    "n": 2,
    "scored": 2,
-   "clv": 0.03825,
-   "se": 0.0035499999999999976,
+   "clv": 0.030399999999999996,
+   "se": 0.011399999999999999,
    "verdict_at": 200,
    "status": "live paper, inside the record above"
   },
