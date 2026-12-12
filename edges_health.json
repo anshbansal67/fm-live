@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-12T14:25:06Z",
+ "ts": "2026-12-12T15:29:06Z",
  "source": "mac",
  "overall": "WARN",
  "checks": {
@@ -9,31 +9,31 @@
   },
   "gaps over 30 min (24 h)": {
    "state": "WARN",
-   "why": "2 gap(s): 11 Dec 14:42-15:22 UTC (40 min); 11 Dec 15:48-22:20 UTC (392 min)"
+   "why": "1 gap(s): 11 Dec 15:48-22:20 UTC (392 min)"
   },
   "picks feed push": {
    "state": "OK",
-   "why": "last push to fm-live 62 min ago"
+   "why": "last push to fm-live 63 min ago"
   },
   "record push": {
    "state": "OK",
-   "why": "last push to fm-live 30 min ago"
+   "why": "last push to fm-live 25 min ago"
   },
   "OddsPapi": {
    "state": "OK",
-   "why": "quota 97/250"
+   "why": "quota 101/250"
   },
   "price feed": {
    "state": "OK",
-   "why": "7 of 125 price snapshots in 24 h had prices (last run errors {403: 4})"
+   "why": "7 of 124 price snapshots in 24 h had prices (last run errors {403: 3})"
   },
   "the-odds-api": {
    "state": "OK",
-   "why": "442 credits left"
+   "why": "440 credits left"
   },
   "cloud run": {
    "state": "OK",
-   "why": "last cloud run 18 min ago (shadow, WARN)"
+   "why": "last cloud run 22 min ago (shadow, WARN)"
   },
   "TheRundown": {
    "state": "OK",
@@ -41,15 +41,10 @@
   },
   "lane hooks": {
    "state": "WARN",
-   "why": "13 failures in the last hour:  edges_players.py failed: rs.py\", line 150, in venue_clause;  edges_players.py failed: rs.py\", line 150, in venue_clause"
+   "why": "5 failures in the last hour:  edges_players.py failed: rs.py\", line 150, in venue_clause;  edges_players.py failed: rs.py\", line 150, in venue_clause"
   }
  },
  "gaps_24h": [
-  {
-   "start": "2026-12-11T14:42Z",
-   "end": "2026-12-11T15:22Z",
-   "minutes": 40
-  },
   {
    "start": "2026-12-11T15:48Z",
    "end": "2026-12-11T22:20Z",
@@ -58,5 +53,5 @@
  ],
  "status": "WARN",
  "since": "2026-12-11T22:24:58Z",
- "reason": "gaps over 30 min (24 h): 2 gap(s): 11 Dec 14:42-15:22 UTC (40 min); 11 Dec 15:48-22:20 UTC (392 min); lane hooks: 13 failures in the last hour:  edges_players.py failed: rs.py\", line 150, in venue_clause;  edges_players.py failed: rs.py\", line 150, in venue_clause"
+ "reason": "gaps over 30 min (24 h): 1 gap(s): 11 Dec 15:48-22:20 UTC (392 min); lane hooks: 5 failures in the last hour:  edges_players.py failed: rs.py\", line 150, in venue_clause;  edges_players.py failed: rs.py\", line 150, in venue_clause"
 }
