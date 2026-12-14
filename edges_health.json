@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-14T17:37:38Z",
+ "ts": "2026-12-14T18:42:35Z",
  "source": "mac",
  "overall": "WARN",
  "checks": {
@@ -12,20 +12,20 @@
    "why": "2 gap(s): 14 Dec 09:51-10:46 UTC (55 min); 14 Dec 10:46-17:36 UTC (410 min)"
   },
   "picks feed push": {
-   "state": "WARN",
-   "why": "last push to fm-live 514 min ago"
+   "state": "OK",
+   "why": "last push to fm-live 63 min ago"
   },
   "record push": {
    "state": "OK",
    "why": "last push to fm-live 0 min ago"
   },
   "OddsPapi": {
-   "state": "WARN",
-   "why": "no early-picks run found"
+   "state": "OK",
+   "why": "quota 120/250"
   },
   "price feed": {
    "state": "OK",
-   "why": "4 of 54 price snapshots in 24 h had prices (last run errors {'net': 5})"
+   "why": "4 of 55 price snapshots in 24 h had prices (last run errors {403: 4})"
   },
   "the-odds-api": {
    "state": "OK",
@@ -33,7 +33,7 @@
   },
   "cloud run": {
    "state": "OK",
-   "why": "last cloud run 30 min ago (shadow, WARN)"
+   "why": "last cloud run 5 min ago (shadow, WARN)"
   },
   "TheRundown": {
    "state": "OK",
@@ -58,5 +58,5 @@
  ],
  "status": "WARN",
  "since": "2026-12-14T10:47:08Z",
- "reason": "gaps over 30 min (24 h): 2 gap(s): 14 Dec 09:51-10:46 UTC (55 min); 14 Dec 10:46-17:36 UTC (410 min); picks feed push: last push to fm-live 514 min ago; OddsPapi: no early-picks run found"
+ "reason": "gaps over 30 min (24 h): 2 gap(s): 14 Dec 09:51-10:46 UTC (55 min); 14 Dec 10:46-17:36 UTC (410 min)"
 }
