@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-18T07:56Z",
+ "asof": "2026-12-18T09:00Z",
  "stages": {
   "1": "Idea",
   "2": "Registered test on past prices",
@@ -13,10 +13,10 @@
    "lane": 2,
    "stage": 3,
    "what": "UK price at least 3% over Pinnacle's fair price, 12-48 h before, or at the toss",
-   "n": 2,
-   "scored": 2,
-   "clv": 0.030399999999999996,
-   "se": 0.011399999999999999,
+   "n": 3,
+   "scored": 3,
+   "clv": 0.008366666666666665,
+   "se": 0.022995386010627825,
    "verdict_at": 200,
    "status": "live paper: the record above"
   },
@@ -25,12 +25,12 @@
    "lane": 2,
    "stage": 3,
    "what": "the same rule on a second price source, from 12 Dec",
-   "n": 0,
-   "scored": 0,
-   "clv": null,
+   "n": 1,
+   "scored": 1,
+   "clv": -0.0357,
    "se": null,
    "verdict_at": 200,
-   "status": "waiting for UK books to price BBL"
+   "status": "live paper, inside the record above"
   },
   {
    "name": "Arm B on the IPL, PSL and T20Is",
@@ -49,12 +49,12 @@
    "lane": 2,
    "stage": 3,
    "what": "each arm judged at 50, 100, 150 and 200 scored picks from 1 Dec, against fixed bars; registered 15 Nov 2026, 22:51 UTC (fm-live commit 17bb755, registered/EDGES-VERDICT-SEQ.md)",
-   "n": 1,
-   "scored": 1,
+   "n": 2,
+   "scored": 2,
    "clv": null,
    "se": null,
    "verdict_at": 50,
-   "status": "next look at 50 scored picks in an arm (1 scored so far, both arms)"
+   "status": "next look at 50 scored picks in an arm (2 scored so far, both arms)"
   },
   {
    "name": "Arm B on ODIs (the-odds-api)",
