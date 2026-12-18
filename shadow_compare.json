@@ -1,11 +1,11 @@
 {
- "asof": "2026-12-18T07:37Z",
+ "asof": "2026-12-18T08:37Z",
  "since": "2026-11-23",
  "mac_picks": 2,
- "cloud_picks": 1,
+ "cloud_picks": 2,
  "matched": 1,
  "mac_only": 1,
- "cloud_only": 0,
+ "cloud_only": 1,
  "same_book": 1,
  "median_abs_price_diff": 0.0,
  "median_minutes_cloud_minus_mac": 3,
@@ -30,6 +30,15 @@
     "price": 2.1
    },
    "cloud": null
+  },
+  {
+   "match": "Melbourne Stars v Adelaide Strikers",
+   "start": "2026-12-18T08:15:00.000Z",
+   "mac": null,
+   "cloud": {
+    "book": "bet365",
+    "price": 2.0
+   }
   }
  ],
  "note": "Counts cover every pick since the shadow start. Detail lists only picks whose match has started. A cloud-only pick still to start is counted, never shown."
