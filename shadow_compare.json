@@ -1,10 +1,10 @@
 {
- "asof": "2026-12-18T09:07Z",
+ "asof": "2026-12-18T09:37Z",
  "since": "2026-11-23",
- "mac_picks": 2,
+ "mac_picks": 3,
  "cloud_picks": 2,
  "matched": 1,
- "mac_only": 1,
+ "mac_only": 2,
  "cloud_only": 1,
  "same_book": 1,
  "median_abs_price_diff": 0.0,
@@ -21,6 +21,15 @@
     "book": "888sport",
     "price": 4.2
    }
+  },
+  {
+   "match": "Adelaide Strikers v Melbourne Stars",
+   "start": "2026-12-18T08:15Z",
+   "mac": {
+    "book": "paddypower",
+    "price": 2.25
+   },
+   "cloud": null
   },
   {
    "match": "Australia v England",
