@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-20T17:17:09Z",
+ "ts": "2026-12-20T18:21:08Z",
  "source": "mac",
  "overall": "OK",
  "checks": {
@@ -17,7 +17,7 @@
   },
   "record push": {
    "state": "OK",
-   "why": "last push to fm-live 25 min ago"
+   "why": "last push to fm-live 20 min ago"
   },
   "OddsPapi": {
    "state": "OK",
@@ -25,7 +25,7 @@
   },
   "price feed": {
    "state": "OK",
-   "why": "1 of 46 price snapshots in 24 h had prices (last run errors {403: 3})"
+   "why": "1 of 47 price snapshots in 24 h had prices (last run errors {403: 3})"
   },
   "the-odds-api": {
    "state": "OK",
@@ -33,7 +33,7 @@
   },
   "cloud run": {
    "state": "OK",
-   "why": "last cloud run 10 min ago (shadow, WARN)"
+   "why": "last cloud run 14 min ago (shadow, WARN)"
   },
   "TheRundown": {
    "state": "OK",
