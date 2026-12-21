@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-21T07:10Z",
+ "asof": "2026-12-21T08:14Z",
  "stages": {
   "1": "Idea",
   "2": "Registered test on past prices",
@@ -13,7 +13,7 @@
    "lane": 2,
    "stage": 3,
    "what": "UK price at least 3% over Pinnacle's fair price, 12-48 h before, or at the toss",
-   "n": 3,
+   "n": 4,
    "scored": 3,
    "clv": 0.008366666666666665,
    "se": 0.022995386010627825,
@@ -37,7 +37,7 @@
    "lane": 2,
    "stage": 3,
    "what": "the same rule on three more competitions (added 15 Nov; the backtest covered IPL and PSL); their picks count towards the 200",
-   "n": 2,
+   "n": 3,
    "scored": 2,
    "clv": 0.030399999999999996,
    "se": 0.011399999999999999,
@@ -49,7 +49,7 @@
    "lane": 2,
    "stage": 3,
    "what": "each arm judged at 50, 100, 150 and 200 scored picks from 1 Dec, against fixed bars; registered 15 Nov 2026, 22:51 UTC (fm-live commit 17bb755, registered/EDGES-VERDICT-SEQ.md)",
-   "n": 2,
+   "n": 3,
    "scored": 2,
    "clv": null,
    "se": null,
